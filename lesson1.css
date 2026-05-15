@@ -1,0 +1,28 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: blue;
+}
+
+.main {
+    background-color: yellow;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+
+.main .left {
+    background-color: red;
+    width: 20%;
+    height: 100vh;
+}
+
+.main .right {
+    background-color: purple;
+    width: 20%;
+    height: 100vh;
+}
